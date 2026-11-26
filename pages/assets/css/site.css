@@ -57,7 +57,7 @@ h1, h2 { color: var(--ink); letter-spacing: 0; }
 .hero-intro, .inner-hero-copy > p:not(.eyebrow) { max-width: 475px; margin-bottom: 27px; color: var(--muted); font-size: 16px; line-height: 1.95; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 23px; }
 .button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 22px; padding: 0 21px; border: 0; border-radius: 3px; font-size: 13px; font-weight: 800; transition: background .2s ease, transform .2s ease; }
-.button-dark { color: var(--white); background: var(--ink); }
+.button-dark { color: var(--white); background: var(--muted); }
 .button-dark:hover { color: var(--ink); }
 .button-yellow { color: var(--ink); background: var(--yellow); }
 .text-link { display: inline-flex; align-items: center; gap: 12px; padding-block: 8px; border-bottom: 1px solid var(--amber); color: var(--ink); font-size: 13px; font-weight: 800; }
